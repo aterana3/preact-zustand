@@ -23,7 +23,7 @@ importers:
         version: 9.28.0
       '@preact/preset-vite':
         specifier: ^2.10.1
-        version: 2.10.1(@babel/core@7.27.4(supports-color@7.2.0))(preact@10.26.8)(supports-color@7.2.0)(vite@6.4.5(@types/node@22.15.30))
+        version: 2.10.1(@babel/core@7.27.4(supports-color@7.2.0))(preact@10.26.8)(supports-color@7.2.0)(vite@6.4.6(@types/node@22.15.30))
       '@types/node':
         specifier: ^22.15.30
         version: 22.15.30
@@ -37,8 +37,8 @@ importers:
         specifier: ^5.8.3
         version: 5.8.3
       vite:
-        specifier: ^6.4.5
-        version: 6.4.5(@types/node@22.15.30)
+        specifier: ^6.4.6
+        version: 6.4.6(@types/node@22.15.30)
 
 packages:
 
@@ -1163,8 +1163,8 @@ packages:
     peerDependencies:
       vite: 5.x || 6.x
 
-  vite@6.4.5:
-    resolution: {integrity: sha512-4enwjFfi4IwtEh0w+jPzpLVOFQiPHmmzPxcHXQOyEur47o6u0jE573DmGpjA+7irXoMLYRZD5ZaFUEneS3abPg==}
+  vite@6.4.6:
+    resolution: {integrity: sha512-RtsraAwEG68idOA6iUOoIpOlcSKROnf815aIq9qHTSrDNpLoBrBa12suyfcEd8qn0xwOVQI1Yhm1GbmTjF600A==}
     engines: {node: ^18.0.0 || ^20.0.0 || >=22.0.0}
     hasBin: true
     peerDependencies:
@@ -1543,18 +1543,19 @@ snapshots:
     dependencies:
       '@nodelib/fs.scandir': 2.1.5
       fastq: 1.19.1
-  '@preact/preset-vite@2.10.1(@babel/core@7.27.4(supports-color@7.2.0))(preact@10.26.8)(supports-color@7.2.0)(vite@6.4.5(@types/node@22.15.30))':
+
+  '@preact/preset-vite@2.10.1(@babel/core@7.27.4(supports-color@7.2.0))(preact@10.26.8)(supports-color@7.2.0)(vite@6.4.6(@types/node@22.15.30))':
     dependencies:
       '@babel/core': 7.27.4(supports-color@7.2.0)
       '@babel/plugin-transform-react-jsx': 7.27.1(@babel/core@7.27.4(supports-color@7.2.0))(supports-color@7.2.0)
       '@babel/plugin-transform-react-jsx-development': 7.27.1(@babel/core@7.27.4(supports-color@7.2.0))(supports-color@7.2.0)
-      '@prefresh/vite': 2.4.7(preact@10.26.8)(supports-color@7.2.0)(vite@6.4.5(@types/node@22.15.30))
+      '@prefresh/vite': 2.4.7(preact@10.26.8)(supports-color@7.2.0)(vite@6.4.6(@types/node@22.15.30))
       '@rollup/pluginutils': 4.2.1
       babel-plugin-transform-hook-names: 1.0.2(@babel/core@7.27.4(supports-color@7.2.0))
       debug: 4.4.1(supports-color@7.2.0)
       kolorist: 1.8.0
-      vite: 6.4.5(@types/node@22.15.30)
-      vite-prerender-plugin: 0.5.10(vite@6.4.5(@types/node@22.15.30))
+      vite: 6.4.6(@types/node@22.15.30)
+      vite-prerender-plugin: 0.5.10(vite@6.4.6(@types/node@22.15.30))
     transitivePeerDependencies:
       - preact
       - supports-color
@@ -1564,8 +1565,10 @@ snapshots:
   '@prefresh/core@1.5.3(preact@10.26.8)':
     dependencies:
       preact: 10.26.8
+
   '@prefresh/utils@1.2.0': {}
-  '@prefresh/vite@2.4.7(preact@10.26.8)(supports-color@7.2.0)(vite@6.4.5(@types/node@22.15.30))':
+
+  '@prefresh/vite@2.4.7(preact@10.26.8)(supports-color@7.2.0)(vite@6.4.6(@types/node@22.15.30))':
     dependencies:
       '@babel/core': 7.27.4(supports-color@7.2.0)
       '@prefresh/babel-plugin': 0.5.1
@@ -1573,7 +1576,7 @@ snapshots:
       '@prefresh/utils': 1.2.0
       '@rollup/pluginutils': 4.2.1
       preact: 10.26.8
-      vite: 6.4.5(@types/node@22.15.30)
+      vite: 6.4.6(@types/node@22.15.30)
     transitivePeerDependencies:
       - supports-color
 
@@ -2287,7 +2290,7 @@ snapshots:
     dependencies:
       punycode: 2.3.1
 
-  vite-prerender-plugin@0.5.10(vite@6.4.5(@types/node@22.15.30)):
+  vite-prerender-plugin@0.5.10(vite@6.4.6(@types/node@22.15.30)):
     dependencies:
       kolorist: 1.8.0
       magic-string: 0.30.17
@@ -2295,9 +2298,9 @@ snapshots:
       simple-code-frame: 1.3.0
       source-map: 0.7.4
       stack-trace: 1.0.0-pre2
-      vite: 6.4.5(@types/node@22.15.30)
+      vite: 6.4.6(@types/node@22.15.30)
 
-  vite@6.4.5(@types/node@22.15.30):
+  vite@6.4.6(@types/node@22.15.30):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.4)
